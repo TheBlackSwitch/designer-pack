@@ -9,3 +9,4 @@ __pycache__/
 log_terminal_cache.json
 export/
 __todo__.web
+export.json
